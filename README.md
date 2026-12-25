@@ -2,7 +2,7 @@
 
 **HappyMerge** is an **18+ card collection, synthesis, and upgrade game** designed for mature audiences. Collect unique character cards, merge duplicates to unlock higher tiers, and build your ultimate roster.
 
-🌐 **Play & Explore:** [Visit Official HappyMerge Website](https://happymerge.fun)
+🌐 **Official Website:** [Visit HappyMerge](https://happymerge.fun)
 
 ---
 
@@ -15,12 +15,11 @@
 ---
 
 ### 🔗 Quick Links
-* 🃏 [Play HappyMerge Online](https://happymerge.fun) — Start collecting and merging character cards.
-* 📖 [Card List & Upgrade Guide](https://happymerge.fun) — Check card rarities, evolution tiers, and gameplay tips.
-* 🆕 [Latest Game Updates](https://happymerge.fun) — Stay up to date with new card pools and events.
+* 🃏 [Play HappyMerge Online](https://login.happymerge.fun/play/) — Start collecting and merging character cards right in your browser.
+* 📱 [Download for Android (APK)](https://happymerge.fun/guides/play-on-android.html) — Get the lightweight mobile version for smooth on-the-go play.
+* 📖 [Card List & Upgrade Guide](https://happymerge.fun/guides/game-introduction.html) — Check card rarities, evolution tiers, and gameplay tips.
 
 ---
 
 ### 📌 Community & Support
-We continuously expand our card pool and progression system with new illustrated characters and events. Feel free to star this repository or visit [HappyMerge](https://happymerge.fun) to start your collection!
-
+We continuously expand our card pool and progression system with new illustrated characters and events. Feel free to star this repository and start your collection!
